@@ -1,3 +1,4 @@
+```mermaid
 classDiagram
     class Market {
         +int time_index = 3600
