@@ -14,3 +14,4 @@ classDiagram
     Market --> agent_100 : manages
     Market --> run_simulation() : uses
     Market --> agent_100_strategy(time: int) : applies
+
