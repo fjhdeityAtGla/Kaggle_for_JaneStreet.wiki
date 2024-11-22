@@ -13,24 +13,15 @@ flowchart TD
     G --> C[Iterate Feature Engineering]
 
     %% Subprocess breakdown
-    subgraph Data Collection
-        B1[Fetch Structured Data]
-        B2[Fetch Unstructured Data]
-        B3[Integrate Data]
-    end
-    B --> Data Collection
+    B --> B1[Fetch Structured Data]
+    B --> B2[Fetch Unstructured Data]
+    B --> B3[Integrate Data]
 
-    subgraph Feature Engineering
-        C1[Generate Event Features]
-        C2[Generate Market Features]
-        C3[Apply NLP]
-        C4[Apply Time Series Analysis]
-    end
-    C --> Feature Engineering
+    C --> C1[Generate Event Features]
+    C --> C2[Generate Market Features]
+    C --> C3[Apply NLP]
+    C --> C4[Apply Time Series Analysis]
 
-    subgraph Model Selection
-        D1[Choose Supervised Model]
-        D2[Choose Unsupervised Model]
-        D3[Choose Deep Learning Model]
-    end
-    D --> Model Selection
+    D --> D1[Choose Supervised Model]
+    D --> D2[Choose Unsupervised Model]
+    D --> D3[Choose Deep Learning Model]
