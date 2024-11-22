@@ -1,3 +1,7 @@
+# Event-Driven Investment Model Flowchart
+
+This flowchart represents the steps involved in building and deploying an event-driven investment model.
+
 ```mermaid
 flowchart TD
     A[Define Event Types] --> B[Collect Data]
