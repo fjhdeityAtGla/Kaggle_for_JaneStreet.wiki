@@ -1,1 +1,1 @@
-![FinancialModel_UML](https://github.com/user-attachments/assets/76d3ef67-8cfc-4f5c-9a95-edeaa30e5174)
+![ExpandedClassDiagram](https://github.com/user-attachments/assets/6cc903b5-5831-4eb6-bf0a-9e288fbb1fe7)
